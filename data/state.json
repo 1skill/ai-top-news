@@ -1201,6 +1201,7 @@
     "https://www.producthunt.com/products/early-access-bearconnect-io": "2026-10-12",
     "https://www.producthunt.com/products/earlybird-5": "2026-11-11",
     "https://www.producthunt.com/products/earnote": "2026-10-17",
+    "https://www.producthunt.com/products/earth-now": "2026-11-29",
     "https://www.producthunt.com/products/easy-peasy-ai": "2026-11-05",
     "https://www.producthunt.com/products/editui": "2026-10-15",
     "https://www.producthunt.com/products/ekline": "2026-11-17",
@@ -1438,6 +1439,7 @@
     "https://www.producthunt.com/products/medium": "2026-11-10",
     "https://www.producthunt.com/products/meetonbridge": "2026-11-05",
     "https://www.producthunt.com/products/meetpaw": "2026-10-18",
+    "https://www.producthunt.com/products/mellow-9": "2026-11-29",
     "https://www.producthunt.com/products/mellow-kids": "2026-11-04",
     "https://www.producthunt.com/products/memorias-3": "2026-11-08",
     "https://www.producthunt.com/products/memoryworks": "2026-11-25",
@@ -1492,6 +1494,7 @@
     "https://www.producthunt.com/products/neura-4": "2026-11-12",
     "https://www.producthunt.com/products/never-boring-ai": "2026-10-02",
     "https://www.producthunt.com/products/newminecraftservers": "2026-10-11",
+    "https://www.producthunt.com/products/nextcloud": "2026-11-29",
     "https://www.producthunt.com/products/nexupira": "2026-11-03",
     "https://www.producthunt.com/products/ngram": "2026-10-12",
     "https://www.producthunt.com/products/nimble-5": "2026-10-14",
@@ -1855,6 +1858,7 @@
     "https://www.producthunt.com/products/vitra-ai-agentic-content-platform": "2026-10-01",
     "https://www.producthunt.com/products/vocascript": "2026-10-09",
     "https://www.producthunt.com/products/vocera": "2026-10-08",
+    "https://www.producthunt.com/products/voice-cursor": "2026-11-29",
     "https://www.producthunt.com/products/voice-memo": "2026-09-30",
     "https://www.producthunt.com/products/volcano-3": "2026-11-20",
     "https://www.producthunt.com/products/voxel51": "2026-10-29",
@@ -2282,6 +2286,10 @@
     "aymericdamien/TensorFlow-Examples": {
       "date": "2026-11-29",
       "stars": 43730
+    },
+    "beautifulrem/forge-neo-remi": {
+      "date": "2026-11-29",
+      "stars": 1241
     },
     "bghira/SimpleTuner": {
       "date": "2026-11-29",
