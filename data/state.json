@@ -11,6 +11,7 @@
     "1039219870": "2026-10-30",
     "1039727169": "2026-08-11",
     "1039733201": "2026-09-02",
+    "1043837948": "2026-12-03",
     "1044283059": "2026-08-11",
     "1049091284": "2026-08-29",
     "1054033219": "2026-08-16",
@@ -516,6 +517,7 @@
     "6766755387": "2026-10-28",
     "6766922910": "2026-08-11",
     "6767364919": "2026-09-03",
+    "6768240254": "2026-12-03",
     "6768513331": "2026-10-12",
     "6768593043": "2026-09-07",
     "6770069878": "2026-11-18",
@@ -532,6 +534,7 @@
     "6777525563": "2026-11-24",
     "6777792345": "2026-08-17",
     "6778099993": "2026-08-14",
+    "6779464388": "2026-12-03",
     "6779936477": "2026-10-17",
     "6779987526": "2026-08-11",
     "6780894475": "2026-10-04",
@@ -731,7 +734,6 @@
     "https://sspai.com/post/114845": "2026-10-07",
     "https://sspai.com/post/114861": "2026-10-14",
     "https://sspai.com/post/114869": "2026-10-09",
-    "https://sspai.com/post/114922": "2026-10-03",
     "https://sspai.com/post/115074": "2026-10-26",
     "https://sspai.com/post/115090": "2026-10-22",
     "https://sspai.com/post/115107": "2026-10-21",
@@ -910,6 +912,10 @@
     "https://sspai.com/post/119867": "2026-12-02",
     "https://sspai.com/post/119902": "2026-12-02",
     "https://sspai.com/post/119918": "2026-12-02",
+    "https://sspai.com/post/119930": "2026-12-03",
+    "https://sspai.com/post/119957": "2026-12-03",
+    "https://sspai.com/post/119984": "2026-12-03",
+    "https://sspai.com/post/119988": "2026-12-03",
     "https://sspai.com/post/84574": "2026-12-02",
     "https://sspai.com/post/85735": "2026-11-12",
     "https://sspai.com/post/92653": "2026-10-14",
@@ -934,7 +940,6 @@
     "https://www.macstories.net/ios/deflector-turns-ios-27-notification-triggers-into-a-shortcut-launcher/": "2026-10-06",
     "https://www.macstories.net/ios/how-to-easily-create-multiple-windows-for-the-same-app-on-iphone-duo/": "2026-11-03",
     "https://www.macstories.net/linked/app-icons-should-be-iconic/": "2026-11-17",
-    "https://www.macstories.net/linked/apple-announces-plan-to-impose-new-full-disk-access-controls-on-mac-developers/": "2026-10-03",
     "https://www.macstories.net/linked/apple-details-siri-ai-daily-usage-limits-for-2027/": "2026-11-17",
     "https://www.macstories.net/linked/apple-frames-and-frames-cli-updated-with-ipad-mini-a20-pro-apple-watch-ultra-4-support/": "2026-11-05",
     "https://www.macstories.net/linked/apple-investigating-options-for-extending-web-content-under-iphone-duos-safari-controls/": "2026-10-24",
@@ -958,6 +963,7 @@
     "https://www.macstories.net/news/apple-releases-ios-and-ipados-27-2-with-apple-pencil-support-for-iphone-duo-and-smarter-siri/": "2026-10-27",
     "https://www.macstories.net/news/apple-reports-q4-2026-revenue-of-114-5-billion/": "2026-11-02",
     "https://www.macstories.net/news/apple-reveals-homepod-mini-2-with-new-colors-richer-sound-and-siri-ai/": "2026-10-13",
+    "https://www.macstories.net/news/apple-reveals-the-winners-of-the-2026-app-store-awards/": "2026-12-03",
     "https://www.macstories.net/news/apple-teams-up-with-lg-electronics-and-schneider-electric-to-offer-the-apple-home-collection/": "2026-10-13",
     "https://www.macstories.net/news/apple-unveils-homeview-a-smart-home-display-powered-by-siri-ai/": "2026-10-13",
     "https://www.macstories.net/news/apple-updates-the-entry-level-14-inch-macbook-pro-with-the-m6/": "2026-10-27",
@@ -981,6 +987,7 @@
     "https://www.macstories.net/news/visual-intelligence-is-coming-to-the-ipads-camera-app/": "2026-11-18",
     "https://www.macstories.net/notes/apple-frames-cli-2-0-now-with-an-mcp-server/": "2026-12-02",
     "https://www.macstories.net/notes/macos-27-3s-full-disk-access-changes-no-biggie/": "2026-11-17",
+    "https://www.macstories.net/notes/remctl-2-8-brings-a-raycast-extension-for-fast-keyboard-driven-reminders-access/": "2026-12-03",
     "https://www.macstories.net/reviews/a-closer-look-at-apples-upcoming-creator-studio-update/": "2026-11-05",
     "https://www.macstories.net/reviews/chatgpt-dots-gain-widget-and-new-shortcuts-actions/": "2026-10-19",
     "https://www.macstories.net/reviews/ipad-mini-2026-review-pushing-the-boundaries-with-apples-smallest-ipad/": "2026-11-03",
@@ -1002,7 +1009,6 @@
     "https://www.macstories.net/stories/macbook-pro-with-touch-a-mac-for-the-ipad-generation/": "2026-10-29",
     "https://www.macstories.net/stories/macremote-connect-any-agent-to-your-macs-tools-now-free-and-open-source/": "2026-11-26",
     "https://www.macstories.net/stories/notes-from-apples-siri-ai-labs-schemas-tools-and-skills/": "2026-11-07",
-    "https://www.macstories.net/stories/openais-dots-a-first-look/": "2026-10-03",
     "https://www.macstories.net/stories/siri-ais-evolution-is-both-surprising-and-obvious/": "2026-11-04",
     "https://www.producthunt.com/products/1password": "2026-10-24",
     "https://www.producthunt.com/products/2g": "2026-10-26",
@@ -1014,9 +1020,9 @@
     "https://www.producthunt.com/products/adobe-ai-assistant": "2026-11-12",
     "https://www.producthunt.com/products/adsgroom": "2026-11-29",
     "https://www.producthunt.com/products/aeosome": "2026-12-01",
+    "https://www.producthunt.com/products/aera-browser": "2026-12-03",
     "https://www.producthunt.com/products/afterlid": "2026-10-29",
     "https://www.producthunt.com/products/afterparty": "2026-10-16",
-    "https://www.producthunt.com/products/agent-activity": "2026-10-03",
     "https://www.producthunt.com/products/agent-clan": "2026-11-08",
     "https://www.producthunt.com/products/agent-craft": "2026-10-13",
     "https://www.producthunt.com/products/agent-inbox": "2026-11-02",
@@ -1037,6 +1043,7 @@
     "https://www.producthunt.com/products/aiteam-space": "2026-11-20",
     "https://www.producthunt.com/products/alkera": "2026-10-07",
     "https://www.producthunt.com/products/allmodels-io": "2026-10-26",
+    "https://www.producthunt.com/products/altasec": "2026-12-03",
     "https://www.producthunt.com/products/alter-contacts-ai-client-relationships": "2026-11-21",
     "https://www.producthunt.com/products/amazon-ergo": "2026-12-02",
     "https://www.producthunt.com/products/animatica-autoposer-pro": "2026-10-21",
@@ -1052,6 +1059,7 @@
     "https://www.producthunt.com/products/assemblyai": "2026-11-18",
     "https://www.producthunt.com/products/asymptotelabs": "2026-11-02",
     "https://www.producthunt.com/products/atelier-9": "2026-10-16",
+    "https://www.producthunt.com/products/athletedata-mcp": "2026-12-03",
     "https://www.producthunt.com/products/audiocentral": "2026-11-06",
     "https://www.producthunt.com/products/august-cyber": "2026-11-30",
     "https://www.producthunt.com/products/aurora-lifeline": "2026-10-14",
@@ -1074,8 +1082,8 @@
     "https://www.producthunt.com/products/beam-win": "2026-10-19",
     "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse": "2026-10-18",
     "https://www.producthunt.com/products/beebranch": "2026-11-01",
-    "https://www.producthunt.com/products/bevel-software": "2026-10-03",
     "https://www.producthunt.com/products/bifura": "2026-11-26",
+    "https://www.producthunt.com/products/bitebye": "2026-12-03",
     "https://www.producthunt.com/products/bits-4": "2026-10-22",
     "https://www.producthunt.com/products/blink-35": "2026-11-25",
     "https://www.producthunt.com/products/blomma": "2026-11-16",
@@ -1100,6 +1108,7 @@
     "https://www.producthunt.com/products/canva": "2026-10-24",
     "https://www.producthunt.com/products/capitol-alpha-machine": "2026-10-20",
     "https://www.producthunt.com/products/capnot": "2026-11-07",
+    "https://www.producthunt.com/products/capstacker": "2026-12-03",
     "https://www.producthunt.com/products/captureflow": "2026-11-14",
     "https://www.producthunt.com/products/capybara-court": "2026-10-04",
     "https://www.producthunt.com/products/cardpointers": "2026-11-04",
@@ -1155,15 +1164,14 @@
     "https://www.producthunt.com/products/corvo-3": "2026-11-03",
     "https://www.producthunt.com/products/craft-agents": "2026-10-17",
     "https://www.producthunt.com/products/cravelens": "2026-10-14",
+    "https://www.producthunt.com/products/createos": "2026-12-03",
     "https://www.producthunt.com/products/creatify": "2026-11-17",
     "https://www.producthunt.com/products/creavit-studio": "2026-11-22",
     "https://www.producthunt.com/products/croft-2": "2026-10-19",
-    "https://www.producthunt.com/products/crowny-2": "2026-10-03",
     "https://www.producthunt.com/products/crystl-multitasking-terminal": "2026-11-06",
     "https://www.producthunt.com/products/csuite": "2026-10-14",
     "https://www.producthunt.com/products/cubbypad": "2026-10-31",
     "https://www.producthunt.com/products/cube-forms": "2026-10-12",
-    "https://www.producthunt.com/products/cubicle-2": "2026-10-03",
     "https://www.producthunt.com/products/cue-voice-keyboard": "2026-11-09",
     "https://www.producthunt.com/products/cullman": "2026-11-24",
     "https://www.producthunt.com/products/cup-of-sugar-2": "2026-11-20",
@@ -1189,7 +1197,6 @@
     "https://www.producthunt.com/products/depost-ai": "2026-11-27",
     "https://www.producthunt.com/products/dereference-the-100x-ide": "2026-10-14",
     "https://www.producthunt.com/products/deskbeam": "2026-12-01",
-    "https://www.producthunt.com/products/deskcord-chat": "2026-10-03",
     "https://www.producthunt.com/products/deskfit": "2026-12-01",
     "https://www.producthunt.com/products/deskfleet": "2026-11-26",
     "https://www.producthunt.com/products/dev-null": "2026-10-20",
@@ -1249,7 +1256,6 @@
     "https://www.producthunt.com/products/fastrouter-ai": "2026-10-05",
     "https://www.producthunt.com/products/featherweight-dictation": "2026-10-07",
     "https://www.producthunt.com/products/fedora-linux-45": "2026-11-04",
-    "https://www.producthunt.com/products/feelmymac": "2026-10-03",
     "https://www.producthunt.com/products/fieldwork-code": "2026-11-19",
     "https://www.producthunt.com/products/figma": "2026-10-07",
     "https://www.producthunt.com/products/figschema": "2026-11-10",
@@ -1274,7 +1280,6 @@
     "https://www.producthunt.com/products/fompi": "2026-11-25",
     "https://www.producthunt.com/products/foragent": "2026-11-10",
     "https://www.producthunt.com/products/form-action-store": "2026-11-27",
-    "https://www.producthunt.com/products/foundrradio": "2026-10-03",
     "https://www.producthunt.com/products/foxpit": "2026-11-12",
     "https://www.producthunt.com/products/framefields": "2026-10-19",
     "https://www.producthunt.com/products/fraud-blocker": "2026-10-28",
@@ -1394,7 +1399,6 @@
     "https://www.producthunt.com/products/keynod": "2026-12-02",
     "https://www.producthunt.com/products/keypaste-2": "2026-12-01",
     "https://www.producthunt.com/products/keypause": "2026-11-08",
-    "https://www.producthunt.com/products/kilo": "2026-10-03",
     "https://www.producthunt.com/products/kin-6": "2026-10-29",
     "https://www.producthunt.com/products/kino-2": "2026-11-18",
     "https://www.producthunt.com/products/kishi-notch": "2026-10-06",
@@ -1414,6 +1418,7 @@
     "https://www.producthunt.com/products/krea": "2026-10-18",
     "https://www.producthunt.com/products/kudos-smart-wallet": "2026-10-12",
     "https://www.producthunt.com/products/l": "2026-11-12",
+    "https://www.producthunt.com/products/lambdatest": "2026-12-03",
     "https://www.producthunt.com/products/lampa-camera": "2026-11-17",
     "https://www.producthunt.com/products/landbase": "2026-12-02",
     "https://www.producthunt.com/products/lasso-11": "2026-11-17",
@@ -1479,7 +1484,6 @@
     "https://www.producthunt.com/products/milepost-2": "2026-10-12",
     "https://www.producthunt.com/products/minimax-4": "2026-10-26",
     "https://www.producthunt.com/products/mira-tours": "2026-10-14",
-    "https://www.producthunt.com/products/miso-com": "2026-10-03",
     "https://www.producthunt.com/products/mister-blocks": "2026-11-11",
     "https://www.producthunt.com/products/mitra-5": "2026-11-11",
     "https://www.producthunt.com/products/moatly-2": "2026-11-06",
@@ -1530,7 +1534,6 @@
     "https://www.producthunt.com/products/notchisland-2": "2026-11-08",
     "https://www.producthunt.com/products/notchmate": "2026-10-04",
     "https://www.producthunt.com/products/notchpit": "2026-10-11",
-    "https://www.producthunt.com/products/notchware": "2026-10-03",
     "https://www.producthunt.com/products/notchzy-dynamic-island-for-windows": "2026-10-10",
     "https://www.producthunt.com/products/notebook-to-notes": "2026-11-16",
     "https://www.producthunt.com/products/notehouse-2": "2026-10-14",
@@ -1627,7 +1630,6 @@
     "https://www.producthunt.com/products/postmypace": "2026-11-06",
     "https://www.producthunt.com/products/postnitro": "2026-10-13",
     "https://www.producthunt.com/products/postquel": "2026-10-07",
-    "https://www.producthunt.com/products/prefer-2": "2026-10-03",
     "https://www.producthunt.com/products/prelulu": "2026-11-04",
     "https://www.producthunt.com/products/pressure": "2026-11-06",
     "https://www.producthunt.com/products/prism-40": "2026-11-03",
@@ -1701,7 +1703,6 @@
     "https://www.producthunt.com/products/savor-3": "2026-10-27",
     "https://www.producthunt.com/products/scalekit": "2026-11-03",
     "https://www.producthunt.com/products/scape-3": "2026-10-13",
-    "https://www.producthunt.com/products/scmd": "2026-10-03",
     "https://www.producthunt.com/products/screen-studio": "2026-11-01",
     "https://www.producthunt.com/products/screengo": "2026-11-14",
     "https://www.producthunt.com/products/screenwell-ai": "2026-10-14",
@@ -1750,6 +1751,7 @@
     "https://www.producthunt.com/products/specsight": "2026-10-25",
     "https://www.producthunt.com/products/speechshield": "2026-10-05",
     "https://www.producthunt.com/products/spellar": "2026-11-19",
+    "https://www.producthunt.com/products/spherex-space": "2026-12-03",
     "https://www.producthunt.com/products/spiik": "2026-11-15",
     "https://www.producthunt.com/products/spinachi-ai": "2026-10-14",
     "https://www.producthunt.com/products/spira-ai": "2026-10-05",
@@ -1821,7 +1823,6 @@
     "https://www.producthunt.com/products/tetriz-engg-intelligence-connectors": "2026-10-23",
     "https://www.producthunt.com/products/textkit-2": "2026-11-05",
     "https://www.producthunt.com/products/textly-capture-copy-paste": "2026-11-08",
-    "https://www.producthunt.com/products/thanor-ai": "2026-10-03",
     "https://www.producthunt.com/products/the-brains": "2026-10-21",
     "https://www.producthunt.com/products/the-drive-ai-2": "2026-10-13",
     "https://www.producthunt.com/products/the-new-beings": "2026-10-20",
@@ -1881,6 +1882,7 @@
     "https://www.producthunt.com/products/voice-cursor": "2026-11-29",
     "https://www.producthunt.com/products/volcano-3": "2026-11-20",
     "https://www.producthunt.com/products/voxel51": "2026-10-29",
+    "https://www.producthunt.com/products/voxfusion": "2026-12-03",
     "https://www.producthunt.com/products/vresk": "2026-10-07",
     "https://www.producthunt.com/products/vybe-4": "2026-11-20",
     "https://www.producthunt.com/products/waldo-by-wherobots": "2026-11-18",
@@ -1889,7 +1891,6 @@
     "https://www.producthunt.com/products/wanaka-studio": "2026-11-04",
     "https://www.producthunt.com/products/watch-reader": "2026-11-26",
     "https://www.producthunt.com/products/watchflows": "2026-11-09",
-    "https://www.producthunt.com/products/wattmate": "2026-10-03",
     "https://www.producthunt.com/products/wavefunction": "2026-11-03",
     "https://www.producthunt.com/products/webless": "2026-11-22",
     "https://www.producthunt.com/products/wellbreak": "2026-11-24",
@@ -1902,6 +1903,7 @@
     "https://www.producthunt.com/products/wingmen": "2026-11-05",
     "https://www.producthunt.com/products/winneradspy": "2026-10-31",
     "https://www.producthunt.com/products/winq": "2026-10-14",
+    "https://www.producthunt.com/products/wiro-ai": "2026-12-03",
     "https://www.producthunt.com/products/wispim-online-teleprompter": "2026-11-22",
     "https://www.producthunt.com/products/withhuman": "2026-10-15",
     "https://www.producthunt.com/products/wizstar": "2026-11-27",
@@ -1927,479 +1929,479 @@
   },
   "repos": {
     "1Panel-dev/1Panel": {
-      "date": "2026-12-02",
-      "stars": 37574
+      "date": "2026-12-03",
+      "stars": 37587
     },
     "AI-Efficiency/Awesome-Model-Quantization": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 2475
     },
     "AI4Finance-Foundation/FinGPT": {
-      "date": "2026-12-02",
-      "stars": 21752
+      "date": "2026-12-03",
+      "stars": 21757
     },
     "AI4Finance-Foundation/FinRobot": {
-      "date": "2026-12-02",
-      "stars": 8502
+      "date": "2026-12-03",
+      "stars": 8510
     },
     "AccumulateMore/CV": {
-      "date": "2026-12-02",
-      "stars": 24388
+      "date": "2026-12-03",
+      "stars": 24390
     },
     "Anil-matcha/Open-Generative-AI": {
-      "date": "2026-12-02",
-      "stars": 37360
+      "date": "2026-12-03",
+      "stars": 37522
     },
     "Aratako/Irodori-TTS": {
-      "date": "2026-12-02",
-      "stars": 1715
+      "date": "2026-12-03",
+      "stars": 1721
     },
     "AstrBotDevs/AstrBot": {
-      "date": "2026-12-02",
-      "stars": 47856
+      "date": "2026-12-03",
+      "stars": 47904
     },
     "BradyFU/Awesome-Multimodal-Large-Language-Models": {
-      "date": "2026-12-02",
-      "stars": 18098
+      "date": "2026-12-03",
+      "stars": 18100
     },
     "Canner/WrenAI": {
       "date": "2026-12-02",
       "stars": 18457
     },
     "ChenHsing/Awesome-Video-Diffusion-Models": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 2333
     },
     "CherryHQ/cherry-studio": {
-      "date": "2026-12-02",
-      "stars": 54057
+      "date": "2026-12-03",
+      "stars": 54086
     },
     "ChromeDevTools/chrome-devtools-mcp": {
-      "date": "2026-12-02",
-      "stars": 60160
+      "date": "2026-12-03",
+      "stars": 60327
     },
     "ComposioHQ/awesome-claude-skills": {
-      "date": "2026-12-02",
-      "stars": 80835
+      "date": "2026-12-03",
+      "stars": 80916
     },
     "CopilotKit/CopilotKit": {
-      "date": "2026-12-02",
-      "stars": 39089
+      "date": "2026-12-03",
+      "stars": 39120
     },
     "CryptoAILab/Awesome-LM-SSP": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 2112
     },
     "D4Vinci/Scrapling": {
-      "date": "2026-12-02",
-      "stars": 107592
+      "date": "2026-12-03",
+      "stars": 107818
     },
     "Developer-Y/cs-video-courses": {
-      "date": "2026-12-02",
-      "stars": 85113
+      "date": "2026-12-03",
+      "stars": 85116
     },
     "DietrichGebert/ponytail": {
-      "date": "2026-12-02",
-      "stars": 203325
+      "date": "2026-12-03",
+      "stars": 204126
     },
     "Ebony-Vinyl/dsh-our-free-model": {
-      "date": "2026-12-02",
-      "stars": 92657
+      "date": "2026-12-03",
+      "stars": 93518
     },
     "FareedKhan-dev/train-llm-from-scratch": {
-      "date": "2026-12-02",
-      "stars": 13358
+      "date": "2026-12-03",
+      "stars": 13378
     },
     "FlashML-org/FreeVideo": {
-      "date": "2026-12-02",
-      "stars": 5677
+      "date": "2026-12-03",
+      "stars": 5767
     },
     "FlowiseAI/Flowise": {
-      "date": "2026-12-02",
-      "stars": 55612
+      "date": "2026-12-03",
+      "stars": 55609
     },
     "GoogleCloudPlatform/generative-ai": {
-      "date": "2026-12-02",
-      "stars": 18020
+      "date": "2026-12-03",
+      "stars": 18028
     },
     "Graphify-Labs/graphify": {
-      "date": "2026-12-02",
-      "stars": 156089
+      "date": "2026-12-03",
+      "stars": 156568
     },
     "GreyDGL/PentestGPT": {
       "date": "2026-11-11",
       "stars": 16370
     },
     "HBAI-Ltd/Toonflow-app": {
-      "date": "2026-12-02",
-      "stars": 23489
+      "date": "2026-12-03",
+      "stars": 23600
     },
     "HKUDS/DeepTutor": {
-      "date": "2026-12-02",
-      "stars": 65047
+      "date": "2026-12-03",
+      "stars": 65380
     },
     "HKUDS/LightRAG": {
-      "date": "2026-12-02",
-      "stars": 40992
+      "date": "2026-12-03",
+      "stars": 41012
     },
     "HKUDS/nanobot": {
       "date": "2026-11-08",
       "stars": 49917
     },
     "HumanSignal/label-studio": {
-      "date": "2026-12-02",
-      "stars": 28807
+      "date": "2026-12-03",
+      "stars": 28815
     },
     "ItzCrazyKns/Vane": {
-      "date": "2026-12-02",
-      "stars": 38394
+      "date": "2026-12-03",
+      "stars": 38398
     },
     "JaidedAI/EasyOCR": {
-      "date": "2026-12-02",
-      "stars": 30188
+      "date": "2026-12-03",
+      "stars": 30191
     },
     "JuliaLang/julia": {
-      "date": "2026-12-02",
-      "stars": 49320
+      "date": "2026-12-03",
+      "stars": 49318
     },
     "JuliusBrussee/caveman": {
-      "date": "2026-12-02",
-      "stars": 124356
+      "date": "2026-12-03",
+      "stars": 124628
     },
     "KalyanKS-NLP/llm-engineer-toolkit": {
-      "date": "2026-12-02",
-      "stars": 11128
+      "date": "2026-12-03",
+      "stars": 11166
     },
     "Kong/kong": {
-      "date": "2026-12-02",
-      "stars": 44438
+      "date": "2026-12-03",
+      "stars": 44440
     },
     "Leonxlnx/taste-skill": {
-      "date": "2026-12-02",
-      "stars": 124414
+      "date": "2026-12-03",
+      "stars": 125075
     },
     "LibreChat-AI/LibreChat": {
-      "date": "2026-12-02",
-      "stars": 47767
+      "date": "2026-12-03",
+      "stars": 47795
     },
     "Lightning-AI/litgpt": {
-      "date": "2026-12-02",
-      "stars": 13772
+      "date": "2026-12-03",
+      "stars": 13773
     },
     "Lightning-AI/pytorch-lightning": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 31488
     },
     "Lightricks/ComfyUI-LTXVideo": {
-      "date": "2026-12-02",
-      "stars": 4302
+      "date": "2026-12-03",
+      "stars": 4304
     },
     "Lightricks/LTX-Video": {
-      "date": "2026-12-02",
-      "stars": 11579
+      "date": "2026-12-03",
+      "stars": 11595
     },
     "MaaAssistantArknights/MaaAssistantArknights": {
-      "date": "2026-12-02",
-      "stars": 24898
+      "date": "2026-12-03",
+      "stars": 24920
     },
     "MaximeVandegar/Papers-in-100-Lines-of-Code": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 2919
     },
     "MemPalace/mempalace": {
-      "date": "2026-12-02",
-      "stars": 60793
+      "date": "2026-12-03",
+      "stars": 60802
     },
     "Mintplex-Labs/anything-llm": {
-      "date": "2026-12-02",
-      "stars": 68856
+      "date": "2026-12-03",
+      "stars": 68882
     },
     "ModelTC/LightX2V": {
-      "date": "2026-12-02",
-      "stars": 3045
+      "date": "2026-12-03",
+      "stars": 3053
     },
     "NVIDIA-NeMo/Speech": {
-      "date": "2026-12-02",
-      "stars": 18807
+      "date": "2026-12-03",
+      "stars": 18811
     },
     "NVIDIA/Megatron-LM": {
-      "date": "2026-12-02",
-      "stars": 18609
+      "date": "2026-12-03",
+      "stars": 18614
     },
     "NirDiamant/GenAI_Agents": {
-      "date": "2026-12-02",
-      "stars": 25175
+      "date": "2026-12-03",
+      "stars": 25198
     },
     "NirDiamant/RAG_Techniques": {
-      "date": "2026-12-02",
-      "stars": 30610
+      "date": "2026-12-03",
+      "stars": 30641
     },
     "NirDiamant/agents-towards-production": {
-      "date": "2026-12-02",
-      "stars": 21975
+      "date": "2026-12-03",
+      "stars": 21983
     },
     "NousResearch/hermes-agent": {
-      "date": "2026-12-02",
-      "stars": 267669
+      "date": "2026-12-03",
+      "stars": 267994
     },
     "OpenHands/OpenHands": {
-      "date": "2026-12-02",
-      "stars": 94745
+      "date": "2026-12-03",
+      "stars": 94819
     },
     "OpenImagingLab/FlashVSR": {
-      "date": "2026-12-02",
-      "stars": 1987
+      "date": "2026-12-03",
+      "stars": 1988
     },
     "OpenMOSS/MOSS": {
-      "date": "2026-12-02",
-      "stars": 12391
+      "date": "2026-12-03",
+      "stars": 12392
     },
     "OpenMOSS/MOVA": {
       "date": "2026-11-11",
       "stars": 1141
     },
     "OpenMontageInc/OpenMontage": {
-      "date": "2026-12-02",
-      "stars": 85017
+      "date": "2026-12-03",
+      "stars": 85307
     },
     "OpenRLHF/OpenRLHF": {
-      "date": "2026-12-02",
-      "stars": 10195
+      "date": "2026-12-03",
+      "stars": 10199
     },
     "PKU-YuanGroup/Helios": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 2290
     },
     "PaddlePaddle/PaddleOCR": {
-      "date": "2026-12-02",
-      "stars": 93615
+      "date": "2026-12-03",
+      "stars": 93702
     },
     "Panniantong/Agent-Reach": {
-      "date": "2026-12-02",
-      "stars": 116615
+      "date": "2026-12-03",
+      "stars": 116896
     },
     "PrunaAI/pruna": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 1407
     },
     "Robbyant/lingbot-map": {
-      "date": "2026-12-02",
-      "stars": 19441
+      "date": "2026-12-03",
+      "stars": 19487
     },
     "RunanywhereAI/runanywhere-sdks": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 10362
     },
     "Shubhamsaboo/awesome-llm-apps": {
-      "date": "2026-12-02",
-      "stars": 146560
+      "date": "2026-12-03",
+      "stars": 146735
     },
     "Significant-Gravitas/AutoGPT": {
-      "date": "2026-12-02",
-      "stars": 188251
+      "date": "2026-12-03",
+      "stars": 188263
     },
     "Snailclimb/JavaGuide": {
-      "date": "2026-12-02",
-      "stars": 159768
+      "date": "2026-12-03",
+      "stars": 159778
     },
     "TauricResearch/TradingAgents": {
-      "date": "2026-12-02",
-      "stars": 124384
+      "date": "2026-12-03",
+      "stars": 124562
     },
     "Tencent-Hunyuan/HunyuanVideo": {
-      "date": "2026-12-02",
-      "stars": 12862
+      "date": "2026-12-03",
+      "stars": 12872
     },
     "Tencent-Hunyuan/Prism": {
-      "date": "2026-12-02",
-      "stars": 1476
+      "date": "2026-12-03",
+      "stars": 1488
     },
     "Tencent/WeKnora": {
-      "date": "2026-12-02",
-      "stars": 38661
+      "date": "2026-12-03",
+      "stars": 38767
     },
     "Tencent/ncnn": {
-      "date": "2026-12-02",
-      "stars": 24143
+      "date": "2026-12-03",
+      "stars": 24151
     },
     "The-Art-of-Hacking/h4cker": {
-      "date": "2026-12-02",
-      "stars": 30469
+      "date": "2026-12-03",
+      "stars": 30487
     },
     "The-Pocket/PocketFlow": {
       "date": "2026-11-23",
       "stars": 11344
     },
     "The-Vibe-Company/quivr": {
-      "date": "2026-12-02",
-      "stars": 39664
+      "date": "2026-12-03",
+      "stars": 39665
     },
     "TingsongYu/PyTorch-Tutorial-2nd": {
-      "date": "2026-12-02",
-      "stars": 4644
+      "date": "2026-12-03",
+      "stars": 4646
     },
     "VectifyAI/PageIndex": {
-      "date": "2026-12-02",
-      "stars": 40867
+      "date": "2026-12-03",
+      "stars": 40879
     },
     "WangRongsheng/awesome-LLM-resources": {
-      "date": "2026-12-02",
-      "stars": 9120
+      "date": "2026-12-03",
+      "stars": 9127
     },
     "Zheng-Chong/CatVTON-Page": {
-      "date": "2026-12-02",
-      "stars": 1913
+      "date": "2026-12-03",
+      "stars": 1912
     },
     "a2aproject/A2A": {
-      "date": "2026-12-02",
-      "stars": 26783
+      "date": "2026-12-03",
+      "stars": 26814
     },
     "aaif-goose/goose": {
       "date": "2026-12-02",
       "stars": 57241
     },
     "academic/awesome-datascience": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 30386
     },
     "affaan-m/ECC": {
-      "date": "2026-12-02",
-      "stars": 314893
+      "date": "2026-12-03",
+      "stars": 315699
     },
     "agentscope-ai/QwenPaw": {
-      "date": "2026-12-02",
-      "stars": 38404
+      "date": "2026-12-03",
+      "stars": 38455
     },
     "agentscope-ai/agentscope": {
-      "date": "2026-12-02",
-      "stars": 37045
+      "date": "2026-12-03",
+      "stars": 37122
     },
     "ahujasid/mcp-for-blender": {
-      "date": "2026-12-02",
-      "stars": 36749
+      "date": "2026-12-03",
+      "stars": 36997
     },
     "ai-job-search-dev/ai-job-search": {
-      "date": "2026-12-02",
-      "stars": 74261
+      "date": "2026-12-03",
+      "stars": 74443
     },
     "aishwaryanr/awesome-generative-ai-guide": {
-      "date": "2026-12-02",
-      "stars": 30472
+      "date": "2026-12-03",
+      "stars": 30485
     },
     "alibaba/arthas": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 37647
     },
     "alibaba/open-code-review": {
-      "date": "2026-12-02",
-      "stars": 57834
+      "date": "2026-12-03",
+      "stars": 58008
     },
     "alicevision/Meshroom": {
-      "date": "2026-12-02",
-      "stars": 13130
+      "date": "2026-12-03",
+      "stars": 13132
     },
     "apache/airflow": {
-      "date": "2026-12-02",
-      "stars": 47801
+      "date": "2026-12-03",
+      "stars": 47826
     },
     "asgeirtj/system_prompts_leaks": {
-      "date": "2026-12-02",
-      "stars": 73942
+      "date": "2026-12-03",
+      "stars": 74036
     },
     "ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code": {
-      "date": "2026-12-02",
-      "stars": 37961
+      "date": "2026-12-03",
+      "stars": 37973
     },
     "aymericdamien/TensorFlow-Examples": {
-      "date": "2026-12-02",
-      "stars": 43730
+      "date": "2026-12-03",
+      "stars": 43729
     },
     "beautifulrem/forge-neo-remi": {
-      "date": "2026-12-02",
-      "stars": 1869
+      "date": "2026-12-03",
+      "stars": 2061
     },
     "bghira/SimpleTuner": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 2965
     },
     "bharathgs/Awesome-pytorch-list": {
-      "date": "2026-12-02",
-      "stars": 16775
+      "date": "2026-12-03",
+      "stars": 16778
     },
     "bojieli/ai-agent-book": {
-      "date": "2026-12-02",
-      "stars": 60608
+      "date": "2026-12-03",
+      "stars": 60700
     },
     "browser-use/browser-use": {
-      "date": "2026-12-02",
-      "stars": 122545
+      "date": "2026-12-03",
+      "stars": 122675
     },
     "bytedance/UI-TARS-desktop": {
-      "date": "2026-12-02",
-      "stars": 39595
+      "date": "2026-12-03",
+      "stars": 39596
     },
     "bytedance/deer-flow": {
-      "date": "2026-12-02",
-      "stars": 86059
+      "date": "2026-12-03",
+      "stars": 86100
     },
     "calesthio/OpenMontage": {
       "date": "2026-11-07",
       "stars": 77882
     },
     "camel-ai/camel": {
-      "date": "2026-12-02",
-      "stars": 18088
+      "date": "2026-12-03",
+      "stars": 18086
     },
     "carla-simulator/carla": {
-      "date": "2026-12-02",
-      "stars": 14749
+      "date": "2026-12-03",
+      "stars": 14755
     },
     "cheaper-inference/OmniRoute": {
-      "date": "2026-12-02",
-      "stars": 91752
+      "date": "2026-12-03",
+      "stars": 91990
     },
     "chengzeyi/Comfy-WaveSpeed": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 1238
     },
     "code-yeongyu/oh-my-openagent": {
-      "date": "2026-12-02",
-      "stars": 71280
+      "date": "2026-12-03",
+      "stars": 71307
     },
     "colmap/colmap": {
-      "date": "2026-12-02",
-      "stars": 13351
+      "date": "2026-12-03",
+      "stars": 13358
     },
     "continuedev/continue": {
-      "date": "2026-12-02",
-      "stars": 36604
+      "date": "2026-12-03",
+      "stars": 36615
     },
     "coze-dev/coze-studio": {
       "date": "2026-11-26",
       "stars": 21826
     },
     "cvat-ai/cvat": {
-      "date": "2026-12-02",
-      "stars": 17245
+      "date": "2026-12-03",
+      "stars": 17253
     },
     "datajuicer/data-juicer": {
-      "date": "2026-12-02",
-      "stars": 7293
+      "date": "2026-12-03",
+      "stars": 7299
     },
     "datalab-to/marker": {
-      "date": "2026-12-02",
-      "stars": 41157
+      "date": "2026-12-03",
+      "stars": 41174
     },
     "datawhalechina/happy-llm": {
-      "date": "2026-12-02",
-      "stars": 35185
+      "date": "2026-12-03",
+      "stars": 35201
     },
     "datawhalechina/hello-agents": {
-      "date": "2026-12-02",
-      "stars": 88448
+      "date": "2026-12-03",
+      "stars": 88629
     },
     "davisking/dlib": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 14484
     },
     "daytonaio/daytona": {
@@ -2407,563 +2409,567 @@
       "stars": 71303
     },
     "deepfakes/faceswap": {
-      "date": "2026-12-02",
-      "stars": 57642
+      "date": "2026-12-03",
+      "stars": 57644
     },
     "deepseek-ai/deepseek-harness": {
-      "date": "2026-12-02",
-      "stars": 290011
+      "date": "2026-12-03",
+      "stars": 290533
     },
     "deepset-ai/haystack": {
-      "date": "2026-12-02",
-      "stars": 27151
+      "date": "2026-12-03",
+      "stars": 27161
     },
     "deepspeedai/DeepSpeed": {
-      "date": "2026-12-02",
-      "stars": 43384
+      "date": "2026-12-03",
+      "stars": 43382
     },
     "deezer/spleeter": {
       "date": "2026-11-12",
       "stars": 28522
     },
     "dipakkr/awesome-ai-engineering": {
-      "date": "2026-12-02",
-      "stars": 22672
+      "date": "2026-12-03",
+      "stars": 22673
     },
     "dyad-sh/dyad": {
-      "date": "2026-12-02",
-      "stars": 22506
+      "date": "2026-12-03",
+      "stars": 22518
     },
     "e2b-dev/awesome-ai-agents": {
-      "date": "2026-12-02",
-      "stars": 31172
+      "date": "2026-12-03",
+      "stars": 31187
     },
     "elder-plinius/L1B3RT4S": {
-      "date": "2026-12-02",
-      "stars": 23678
+      "date": "2026-12-03",
+      "stars": 23689
     },
     "esengine/DeepSeek-Reasonix": {
-      "date": "2026-12-02",
-      "stars": 36045
+      "date": "2026-12-03",
+      "stars": 36039
     },
     "explosion/spaCy": {
-      "date": "2026-12-02",
-      "stars": 34110
+      "date": "2026-12-03",
+      "stars": 34115
     },
     "f/prompts.chat": {
-      "date": "2026-12-02",
-      "stars": 179104
+      "date": "2026-12-03",
+      "stars": 179180
     },
     "farion1231/cc-switch": {
-      "date": "2026-12-02",
-      "stars": 158695
+      "date": "2026-12-03",
+      "stars": 158970
     },
     "fengdu78/Coursera-ML-AndrewNg-Notes": {
       "date": "2026-11-08",
       "stars": 38092
     },
     "firecrawl/firecrawl": {
-      "date": "2026-12-02",
-      "stars": 214929
+      "date": "2026-12-03",
+      "stars": 216034
     },
     "garrytan/gstack": {
-      "date": "2026-12-02",
-      "stars": 143235
+      "date": "2026-12-03",
+      "stars": 143353
     },
     "google-ai-edge/mediapipe": {
-      "date": "2026-12-02",
-      "stars": 37988
+      "date": "2026-12-03",
+      "stars": 38006
     },
     "google-gemini/gemini-cli": {
-      "date": "2026-12-02",
-      "stars": 109518
+      "date": "2026-12-03",
+      "stars": 109553
     },
     "google-research/google-research": {
-      "date": "2026-12-02",
-      "stars": 39628
+      "date": "2026-12-03",
+      "stars": 39637
     },
     "google/langextract": {
-      "date": "2026-12-02",
-      "stars": 39438
+      "date": "2026-12-03",
+      "stars": 39458
     },
     "gradio-app/gradio": {
-      "date": "2026-12-02",
-      "stars": 44217
+      "date": "2026-12-03",
+      "stars": 44227
     },
     "guochengqian/Magic123": {
       "date": "2026-11-03",
       "stars": 1623
     },
     "hacksider/Deep-Live-Cam": {
-      "date": "2026-12-02",
-      "stars": 99074
+      "date": "2026-12-03",
+      "stars": 99254
     },
     "haidog-yaqub/MeanFlow": {
       "date": "2026-11-29",
       "stars": 1221
     },
     "hao-ai-lab/FastVideo": {
-      "date": "2026-12-02",
-      "stars": 4867
+      "date": "2026-12-03",
+      "stars": 4869
     },
     "harry0703/MoneyPrinterTurbo": {
-      "date": "2026-12-02",
-      "stars": 147214
+      "date": "2026-12-03",
+      "stars": 147408
     },
     "harvard-edge/cs249r_book": {
-      "date": "2026-12-02",
-      "stars": 30374
+      "date": "2026-12-03",
+      "stars": 30380
     },
     "headroomlabs-ai/headroom": {
-      "date": "2026-12-02",
-      "stars": 81330
+      "date": "2026-12-03",
+      "stars": 81439
     },
     "herdrdev/herdr": {
-      "date": "2026-12-02",
-      "stars": 53892
+      "date": "2026-12-03",
+      "stars": 54060
     },
     "heygen-com/hyperframes": {
-      "date": "2026-12-02",
-      "stars": 94445
+      "date": "2026-12-03",
+      "stars": 95208
     },
     "hiyouga/LlamaFactory": {
-      "date": "2026-12-02",
-      "stars": 76355
+      "date": "2026-12-03",
+      "stars": 76383
     },
     "hpcaitech/ColossalAI": {
-      "date": "2026-12-02",
-      "stars": 41432
+      "date": "2026-12-03",
+      "stars": 41430
     },
     "huggingface/datasets": {
-      "date": "2026-12-02",
-      "stars": 22206
+      "date": "2026-12-03",
+      "stars": 22210
     },
     "huggingface/diffusers": {
-      "date": "2026-12-02",
-      "stars": 34998
+      "date": "2026-12-03",
+      "stars": 35006
     },
     "huggingface/finetrainers": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 1366
     },
     "huggingface/transformers": {
-      "date": "2026-12-02",
-      "stars": 169517
+      "date": "2026-12-03",
+      "stars": 169573
     },
     "huginn/huginn": {
-      "date": "2026-12-02",
-      "stars": 50686
+      "date": "2026-12-03",
+      "stars": 50687
     },
     "hypit-ai/hypit": {
-      "date": "2026-12-02",
-      "stars": 32109
+      "date": "2026-12-03",
+      "stars": 32282
     },
     "infiniflow/ragflow": {
-      "date": "2026-12-02",
-      "stars": 95050
+      "date": "2026-12-03",
+      "stars": 95105
     },
     "invoke-ai/InvokeAI": {
-      "date": "2026-12-02",
-      "stars": 29210
+      "date": "2026-12-03",
+      "stars": 29223
     },
     "jacobgil/pytorch-grad-cam": {
-      "date": "2026-12-02",
-      "stars": 13023
+      "date": "2026-12-03",
+      "stars": 13022
     },
     "jeecgboot/JeecgBoot": {
-      "date": "2026-12-02",
-      "stars": 48699
+      "date": "2026-12-03",
+      "stars": 48718
     },
     "jingyaogong/minimind": {
-      "date": "2026-12-02",
-      "stars": 74618
+      "date": "2026-12-03",
+      "stars": 75209
     },
     "keras-team/keras": {
-      "date": "2026-12-02",
-      "stars": 64459
+      "date": "2026-12-03",
+      "stars": 64464
     },
     "khoj-ai/khoj": {
       "date": "2026-11-30",
       "stars": 38295
     },
     "kmario23/deep-learning-drizzle": {
-      "date": "2026-12-02",
-      "stars": 13004
+      "date": "2026-12-03",
+      "stars": 13005
     },
     "koala73/worldmonitor": {
-      "date": "2026-12-02",
-      "stars": 91408
+      "date": "2026-12-03",
+      "stars": 91449
     },
     "kornia/kornia": {
       "date": "2026-11-30",
       "stars": 12478
     },
     "labmlai/annotated_deep_learning_paper_implementations": {
-      "date": "2026-12-02",
-      "stars": 67813
+      "date": "2026-12-03",
+      "stars": 67819
     },
     "langchain-ai/langchain": {
-      "date": "2026-12-02",
-      "stars": 150285
+      "date": "2026-12-03",
+      "stars": 150347
     },
     "langchain-ai/langgraph": {
-      "date": "2026-12-02",
-      "stars": 45705
+      "date": "2026-12-03",
+      "stars": 45771
     },
     "langflow-ai/langflow": {
-      "date": "2026-12-02",
-      "stars": 157065
+      "date": "2026-12-03",
+      "stars": 157083
     },
     "langfuse/langfuse": {
-      "date": "2026-12-02",
-      "stars": 38106
+      "date": "2026-12-03",
+      "stars": 38172
     },
     "langgenius/dify": {
-      "date": "2026-12-02",
-      "stars": 162284
+      "date": "2026-12-03",
+      "stars": 162371
     },
     "liyupi/ai-guide": {
-      "date": "2026-12-02",
-      "stars": 22606
+      "date": "2026-12-03",
+      "stars": 22639
     },
     "lobehub/lobehub": {
-      "date": "2026-12-02",
-      "stars": 86362
+      "date": "2026-12-03",
+      "stars": 86406
     },
     "lucidrains/vit-pytorch": {
-      "date": "2026-12-02",
-      "stars": 25601
+      "date": "2026-12-03",
+      "stars": 25602
     },
     "ludwig-ai/ludwig": {
       "date": "2026-11-05",
       "stars": 11793
     },
     "lutzroeder/netron": {
-      "date": "2026-12-02",
-      "stars": 33754
+      "date": "2026-12-03",
+      "stars": 33761
     },
     "lyogavin/airllm": {
-      "date": "2026-12-02",
-      "stars": 43790
+      "date": "2026-12-03",
+      "stars": 43862
     },
     "marimo-team/marimo": {
-      "date": "2026-12-02",
-      "stars": 23846
+      "date": "2026-12-03",
+      "stars": 23869
     },
     "mem0ai/mem0": {
-      "date": "2026-12-02",
-      "stars": 69927
+      "date": "2026-12-03",
+      "stars": 69999
     },
     "microsoft/AI-For-Beginners": {
-      "date": "2026-12-02",
-      "stars": 71502
+      "date": "2026-12-03",
+      "stars": 71539
     },
     "microsoft/AirSim": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 18655
     },
     "microsoft/ML-For-Beginners": {
-      "date": "2026-12-02",
-      "stars": 92579
+      "date": "2026-12-03",
+      "stars": 92608
     },
     "microsoft/ai-agents-for-beginners": {
-      "date": "2026-12-02",
-      "stars": 81464
+      "date": "2026-12-03",
+      "stars": 81662
     },
     "microsoft/generative-ai-for-beginners": {
-      "date": "2026-12-02",
-      "stars": 124708
+      "date": "2026-12-03",
+      "stars": 124779
     },
     "microsoft/graphrag": {
-      "date": "2026-12-02",
-      "stars": 36806
+      "date": "2026-12-03",
+      "stars": 36816
     },
     "microsoft/qlib": {
-      "date": "2026-12-02",
-      "stars": 50776
+      "date": "2026-12-03",
+      "stars": 50811
     },
     "microsoft/semantic-kernel": {
-      "date": "2026-12-02",
-      "stars": 28825
+      "date": "2026-12-03",
+      "stars": 28831
     },
     "milvus-io/milvus": {
-      "date": "2026-12-02",
-      "stars": 46793
+      "date": "2026-12-03",
+      "stars": 46800
     },
     "mlfoundations/open_clip": {
-      "date": "2026-12-02",
-      "stars": 14305
+      "date": "2026-12-03",
+      "stars": 14304
     },
     "morluto/rea": {
-      "date": "2026-12-02",
-      "stars": 486747
+      "date": "2026-12-03",
+      "stars": 488203
     },
     "mudler/LocalAI": {
       "date": "2026-11-08",
       "stars": 50248
     },
     "mvanhorn/last30days-skill": {
-      "date": "2026-12-02",
-      "stars": 79270
+      "date": "2026-12-03",
+      "stars": 80058
     },
     "n8n-io/n8n": {
-      "date": "2026-12-02",
-      "stars": 212829
+      "date": "2026-12-03",
+      "stars": 213003
     },
     "nautechsystems/nautilus_trader": {
-      "date": "2026-12-02",
-      "stars": 31987
+      "date": "2026-12-03",
+      "stars": 32018
     },
     "netdata/netdata": {
-      "date": "2026-12-02",
-      "stars": 81736
+      "date": "2026-12-03",
+      "stars": 81763
     },
     "neuml/txtai": {
-      "date": "2026-12-02",
-      "stars": 13764
+      "date": "2026-12-03",
+      "stars": 13769
+    },
+    "nexu-io/openmotion": {
+      "date": "2026-12-03",
+      "stars": 18526
     },
     "nunchux-ai/nunchaku": {
-      "date": "2026-12-02",
-      "stars": 3971
+      "date": "2026-12-03",
+      "stars": 3972
     },
     "ollama/ollama": {
-      "date": "2026-12-02",
-      "stars": 188829
+      "date": "2026-12-03",
+      "stars": 188995
     },
     "open-webui/open-webui": {
-      "date": "2026-12-02",
-      "stars": 160039
+      "date": "2026-12-03",
+      "stars": 160142
     },
     "openbq-org/OpenBB": {
-      "date": "2026-12-02",
-      "stars": 75995
+      "date": "2026-12-03",
+      "stars": 76016
     },
     "opencv/opencv": {
-      "date": "2026-12-02",
-      "stars": 91810
+      "date": "2026-12-03",
+      "stars": 91821
     },
     "openvinotoolkit/openvino": {
-      "date": "2026-12-02",
-      "stars": 13545
+      "date": "2026-12-03",
+      "stars": 13700
     },
     "paperclipai/paperclip": {
-      "date": "2026-12-02",
-      "stars": 118840
+      "date": "2026-12-03",
+      "stars": 119162
     },
     "paperless-ngx/paperless-ngx": {
-      "date": "2026-12-02",
-      "stars": 48874
+      "date": "2026-12-03",
+      "stars": 48905
     },
     "patchy631/ai-engineering-hub": {
-      "date": "2026-12-02",
-      "stars": 42214
+      "date": "2026-12-03",
+      "stars": 42239
     },
     "pathwaycom/serviette": {
-      "date": "2026-12-02",
-      "stars": 58647
+      "date": "2026-12-03",
+      "stars": 58644
     },
     "photoprism/photoprism": {
-      "date": "2026-12-02",
-      "stars": 40505
+      "date": "2026-12-03",
+      "stars": 40510
     },
     "pingcap/tidb": {
-      "date": "2026-12-02",
-      "stars": 40799
+      "date": "2026-12-03",
+      "stars": 40802
     },
     "punkpeye/awesome-mcp-servers": {
-      "date": "2026-12-02",
-      "stars": 98729
+      "date": "2026-12-03",
+      "stars": 98776
     },
     "pytorch/pytorch": {
-      "date": "2026-12-02",
-      "stars": 105894
+      "date": "2026-12-03",
+      "stars": 105932
     },
     "pytorch/vision": {
-      "date": "2026-12-02",
-      "stars": 18045
+      "date": "2026-12-03",
+      "stars": 18051
     },
     "qubvel-org/segmentation_models.pytorch": {
       "date": "2026-11-15",
       "stars": 11806
     },
     "rasbt/LLMs-from-scratch": {
-      "date": "2026-12-02",
-      "stars": 109441
+      "date": "2026-12-03",
+      "stars": 109499
     },
     "ray-project/ray": {
-      "date": "2026-12-02",
-      "stars": 44433
+      "date": "2026-12-03",
+      "stars": 44441
     },
     "rerun-io/rerun": {
       "date": "2026-11-21",
       "stars": 11847
     },
     "roboflow/supervision": {
-      "date": "2026-12-02",
-      "stars": 51775
+      "date": "2026-12-03",
+      "stars": 51788
     },
     "rohitg00/ai-engineering-from-scratch": {
-      "date": "2026-12-02",
-      "stars": 81414
+      "date": "2026-12-03",
+      "stars": 81508
     },
     "rowboatlabs/rowboat": {
       "date": "2026-12-02",
       "stars": 18340
     },
     "rtk-ai/rtk": {
-      "date": "2026-12-02",
-      "stars": 88510
+      "date": "2026-12-03",
+      "stars": 88666
     },
     "run-llama/llama_index": {
-      "date": "2026-12-02",
-      "stars": 53106
+      "date": "2026-12-03",
+      "stars": 53122
     },
     "ruvnet/RuView": {
-      "date": "2026-12-02",
-      "stars": 105845
+      "date": "2026-12-03",
+      "stars": 105955
     },
     "ruvnet/ruflo": {
-      "date": "2026-12-02",
-      "stars": 82774
+      "date": "2026-12-03",
+      "stars": 82818
     },
     "sansan0/TrendRadar": {
-      "date": "2026-12-02",
-      "stars": 64033
+      "date": "2026-12-03",
+      "stars": 64059
     },
     "scikit-learn/scikit-learn": {
-      "date": "2026-12-02",
-      "stars": 68431
+      "date": "2026-12-03",
+      "stars": 68452
     },
     "scraed/LanPaint": {
-      "date": "2026-12-02",
-      "stars": 1501
+      "date": "2026-12-03",
+      "stars": 1502
     },
     "screenpipe/screenpipe": {
-      "date": "2026-12-02",
-      "stars": 22635
+      "date": "2026-12-03",
+      "stars": 22647
     },
     "shadcn-ui/ui": {
-      "date": "2026-12-02",
-      "stars": 129754
+      "date": "2026-12-03",
+      "stars": 129884
     },
     "shanraisshan/claude-code-best-practice": {
       "date": "2026-11-30",
       "stars": 69528
     },
     "shareAI-lab/learn-claude-code": {
-      "date": "2026-12-02",
-      "stars": 81227
+      "date": "2026-12-03",
+      "stars": 81281
     },
     "shivammehta25/Matcha-TTS": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 1375
     },
     "showlab/Awesome-Video-Diffusion": {
-      "date": "2026-12-02",
-      "stars": 5856
+      "date": "2026-12-03",
+      "stars": 5857
     },
     "simstudioai/sim": {
-      "date": "2026-12-02",
-      "stars": 30251
+      "date": "2026-12-03",
+      "stars": 30255
     },
     "spmallick/learnopencv": {
-      "date": "2026-12-02",
-      "stars": 23269
+      "date": "2026-12-03",
+      "stars": 23271
     },
     "stablyai/orca": {
-      "date": "2026-12-02",
-      "stars": 150709
+      "date": "2026-12-03",
+      "stars": 153743
     },
     "stas00/ml-engineering": {
-      "date": "2026-12-02",
-      "stars": 19770
+      "date": "2026-12-03",
+      "stars": 19773
     },
     "stefan-jansen/machine-learning-for-trading": {
-      "date": "2026-12-02",
-      "stars": 22187
+      "date": "2026-12-03",
+      "stars": 22208
     },
     "steven2358/awesome-generative-ai": {
-      "date": "2026-12-02",
-      "stars": 12879
+      "date": "2026-12-03",
+      "stars": 12883
     },
     "streamlit/streamlit": {
-      "date": "2026-12-02",
-      "stars": 46598
+      "date": "2026-12-03",
+      "stars": 46609
     },
     "tensorflow/tensorflow": {
-      "date": "2026-12-02",
-      "stars": 201962
+      "date": "2026-12-03",
+      "stars": 201647
     },
     "tesseract-ocr/tesseract": {
-      "date": "2026-12-02",
-      "stars": 77751
+      "date": "2026-12-03",
+      "stars": 77771
     },
     "thedaviddias/Front-End-Checklist": {
-      "date": "2026-12-02",
-      "stars": 74908
+      "date": "2026-12-03",
+      "stars": 74917
     },
     "thedotmack/claude-mem": {
-      "date": "2026-12-02",
-      "stars": 121294
+      "date": "2026-12-03",
+      "stars": 121532
     },
     "thu-ml/TurboDiffusion": {
-      "date": "2026-12-02",
-      "stars": 3871
+      "date": "2026-12-03",
+      "stars": 3872
     },
     "transformerlab/transformerlab-app": {
-      "date": "2026-12-02",
-      "stars": 5199
+      "date": "2026-12-03",
+      "stars": 5200
     },
     "tt-a1i/archify": {
-      "date": "2026-12-02",
-      "stars": 102338
+      "date": "2026-12-03",
+      "stars": 102851
     },
     "ultralytics/ultralytics": {
-      "date": "2026-12-02",
-      "stars": 63922
+      "date": "2026-12-03",
+      "stars": 63976
     },
     "ultralytics/yolov5": {
-      "date": "2026-12-02",
-      "stars": 58342
+      "date": "2026-12-03",
+      "stars": 58351
     },
     "unclecode/crawl4ai": {
-      "date": "2026-12-02",
-      "stars": 88366
+      "date": "2026-12-03",
+      "stars": 88440
     },
     "unslothai/unsloth": {
-      "date": "2026-12-02",
-      "stars": 80632
+      "date": "2026-12-03",
+      "stars": 80694
     },
     "upstash/context7": {
-      "date": "2026-12-02",
-      "stars": 65785
+      "date": "2026-12-03",
+      "stars": 65827
     },
     "usestrix/strix": {
-      "date": "2026-12-02",
-      "stars": 78670
+      "date": "2026-12-03",
+      "stars": 78883
     },
     "vercel/ai": {
-      "date": "2026-12-02",
-      "stars": 28331
+      "date": "2026-12-03",
+      "stars": 28351
     },
     "verl-project/verl-omni": {
-      "date": "2026-12-02",
-      "stars": 1638
+      "date": "2026-12-03",
+      "stars": 1651
     },
     "virgiliojr94/book-to-skill": {
-      "date": "2026-12-02",
-      "stars": 39510
+      "date": "2026-12-03",
+      "stars": 39626
     },
     "vllm-project/vllm": {
-      "date": "2026-12-02",
-      "stars": 98031
+      "date": "2026-12-03",
+      "stars": 98121
     },
     "wandb/openui": {
-      "date": "2026-12-02",
-      "stars": 22773
+      "date": "2026-12-03",
+      "stars": 22804
     },
     "wkentaro/labelme": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "stars": 16355
     },
     "wladradchenko/wunjo.wladradchenko.ru": {
@@ -2971,8 +2977,8 @@
       "stars": 1189
     },
     "yamadashy/repomix": {
-      "date": "2026-12-02",
-      "stars": 29569
+      "date": "2026-12-03",
+      "stars": 29592
     }
   }
 }
