@@ -594,6 +594,7 @@
     "6839088232": "2026-12-13",
     "6839538233": "2026-12-20",
     "6840494150": "2026-12-20",
+    "6840665098": "2026-12-24",
     "6840866819": "2026-12-17",
     "6841396712": "2026-12-17",
     "6841737465": "2026-12-12",
@@ -605,6 +606,7 @@
     "6845293451": "2026-12-20",
     "6845463976": "2026-12-14",
     "6848137130": "2026-12-20",
+    "6850168516": "2026-12-24",
     "686449807": "2026-12-10",
     "711923939": "2026-12-13",
     "718145625": "2026-10-11",
@@ -836,6 +838,7 @@
     "https://sspai.com/post/121121": "2026-12-21",
     "https://sspai.com/post/121178": "2026-12-21",
     "https://sspai.com/post/121210": "2026-12-22",
+    "https://sspai.com/post/121231": "2026-12-24",
     "https://sspai.com/post/121233": "2026-12-22",
     "https://sspai.com/post/121293": "2026-12-23",
     "https://sspai.com/post/121329": "2026-12-24",
@@ -930,6 +933,7 @@
     "https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/": "2026-12-15",
     "https://www.macstories.net/stories/siri-ais-evolution-is-both-surprising-and-obvious/": "2026-11-04",
     "https://www.macstories.net/stories/the-macstories-selects-2026-lifetime-achievement-award/": "2026-12-21",
+    "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers": "2026-12-24",
     "https://www.producthunt.com/products/2g": "2026-10-26",
     "https://www.producthunt.com/products/3bcad": "2026-11-17",
     "https://www.producthunt.com/products/abbyy-fineparser": "2026-12-20",
@@ -1529,6 +1533,7 @@
     "https://www.producthunt.com/products/prelulu": "2026-11-04",
     "https://www.producthunt.com/products/pressure": "2026-11-06",
     "https://www.producthunt.com/products/prism-40": "2026-11-03",
+    "https://www.producthunt.com/products/prismfold": "2026-12-24",
     "https://www.producthunt.com/products/privacyboard": "2026-11-15",
     "https://www.producthunt.com/products/prohostai": "2026-12-08",
     "https://www.producthunt.com/products/prompt-puncher": "2026-11-21",
@@ -1583,6 +1588,7 @@
     "https://www.producthunt.com/products/rightfont": "2026-11-27",
     "https://www.producthunt.com/products/riverside-fm": "2026-11-01",
     "https://www.producthunt.com/products/ro": "2026-11-28",
+    "https://www.producthunt.com/products/roblox": "2026-12-24",
     "https://www.producthunt.com/products/rocky-2": "2026-12-20",
     "https://www.producthunt.com/products/rodeo-7": "2026-11-10",
     "https://www.producthunt.com/products/roma-2": "2026-12-12",
@@ -1938,6 +1944,10 @@
     "HKUDS/LightRAG": {
       "date": "2026-12-24",
       "stars": 41307
+    },
+    "HandsOnLLM/Hands-On-Large-Language-Models": {
+      "date": "2026-12-24",
+      "stars": 30750
     },
     "HumanSignal/label-studio": {
       "date": "2026-12-24",
@@ -2726,6 +2736,10 @@
     "screenpipe/screenpipe": {
       "date": "2026-12-24",
       "stars": 22847
+    },
+    "sfumato-ai/tela": {
+      "date": "2026-12-24",
+      "stars": 2949
     },
     "shadcn-ui/ui": {
       "date": "2026-12-24",
